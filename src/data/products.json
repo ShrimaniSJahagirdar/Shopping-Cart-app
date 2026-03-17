@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 999.99,
+    "description": "High performance laptop for work and gaming",
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Coffee Maker",
+    "price": 79.99,
+    "description": "Brew perfect coffee every morning",
+    "category": "Kitchen"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "price": 149.99,
+    "description": "Premium sound quality with noise cancellation",
+    "category": "Electronics"
+  },
+  {
+    "id": 4,
+    "name": "Running Shoes",
+    "price": 119.99,
+    "description": "Comfortable shoes for running and everyday wear",
+    "category": "Sports"
+  },
+  {
+    "id": 5,
+    "name": "Desk Lamp",
+    "price": 59.99,
+    "description": "LED desk lamp with adjustable brightness",
+    "category": "Home"
+  },
+  {
+    "id": 6,
+    "name": "Water Bottle",
+    "price": 29.99,
+    "description": "Insulated water bottle keeps drinks cold for 24 hours",
+    "category": "Sports"
+  },
+  {
+    "id": 7,
+    "name": "USB-C Cable",
+    "price": 19.99,
+    "description": "Fast charging USB-C cable with durability",
+    "category": "Electronics"
+  },
+  {
+    "id": 8,
+    "name": "Yoga Mat",
+    "price": 39.99,
+    "description": "Non-slip yoga mat for comfortable practice",
+    "category": "Sports"
+  }
+]
